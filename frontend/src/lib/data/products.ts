@@ -17,18 +17,18 @@ const baseProducts: Product[] = [
     featured: true,
     images: [
       { id: '1-1', url: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop', alt: 'Air Max Quantum front view', width: 600, height: 600 },
-      { id: '1-2', url: 'https://images.unsplash.com/photo-1606107557495-6c3ed0e7ee8e?w=600&h=600&fit=crop', alt: 'Air Max Quantum side view', width: 600, height: 600 },
-      { id: '1-3', url: 'https://images.unsplash.com/photo-1595950653106-4c717e2be3d4?w=600&h=600&fit=crop', alt: 'Air Max Quantum detail', width: 600, height: 600 },
-      { id: '1-4', url: 'https://images.unsplash.com/photo-1584735175315-9d5df9b77e79?w=600&h=600&fit=crop', alt: 'Air Max Quantum on foot', width: 600, height: 600 },
+      { id: '1-2', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'Air Max Quantum side view', width: 600, height: 600 },
+      { id: '1-3', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Air Max Quantum detail', width: 600, height: 600 },
+      { id: '1-4', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'Air Max Quantum on foot', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v1-1', name: 'Black / 9', sku: 'AMQ-BLK-9', price: 189, salePrice: 149, stock: 10, size: '9', color: 'Black', colorHex: '#111', images: [{ id: '1-1', url: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop', alt: 'Black size 9', width: 600, height: 600 }] },
       { id: 'v1-2', name: 'Black / 10', sku: 'AMQ-BLK-10', price: 189, salePrice: 149, stock: 8, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '1-1', url: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop', alt: 'Black size 10', width: 600, height: 600 }] },
       { id: 'v1-3', name: 'Black / 11', sku: 'AMQ-BLK-11', price: 189, salePrice: 149, stock: 6, size: '11', color: 'Black', colorHex: '#111', images: [{ id: '1-1', url: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop', alt: 'Black size 11', width: 600, height: 600 }] },
-      { id: 'v1-4', name: 'White / 9', sku: 'AMQ-WHT-9', price: 189, salePrice: 149, stock: 12, size: '9', color: 'White', colorHex: '#f8f8f8', images: [{ id: '1-2', url: 'https://images.unsplash.com/photo-1606107557495-6c3ed0e7ee8e?w=600&h=600&fit=crop', alt: 'White size 9', width: 600, height: 600 }] },
-      { id: 'v1-5', name: 'White / 10', sku: 'AMQ-WHT-10', price: 189, salePrice: 149, stock: 15, size: '10', color: 'White', colorHex: '#f8f8f8', images: [{ id: '1-2', url: 'https://images.unsplash.com/photo-1606107557495-6c3ed0e7ee8e?w=600&h=600&fit=crop', alt: 'White size 10', width: 600, height: 600 }] },
-      { id: 'v1-6', name: 'White / 11', sku: 'AMQ-WHT-11', price: 189, salePrice: 149, stock: 9, size: '11', color: 'White', colorHex: '#f8f8f8', images: [{ id: '1-2', url: 'https://images.unsplash.com/photo-1606107557495-6c3ed0e7ee8e?w=600&h=600&fit=crop', alt: 'White size 11', width: 600, height: 600 }] },
-      { id: 'v1-7', name: 'Red / 10', sku: 'AMQ-RED-10', price: 189, salePrice: 149, stock: 4, size: '10', color: 'Red', colorHex: '#dc2626', images: [{ id: '1-3', url: 'https://images.unsplash.com/photo-1595950653106-4c717e2be3d4?w=600&h=600&fit=crop', alt: 'Red size 10', width: 600, height: 600 }] },
+      { id: 'v1-4', name: 'White / 9', sku: 'AMQ-WHT-9', price: 189, salePrice: 149, stock: 12, size: '9', color: 'White', colorHex: '#f8f8f8', images: [{ id: '1-2', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'White size 9', width: 600, height: 600 }] },
+      { id: 'v1-5', name: 'White / 10', sku: 'AMQ-WHT-10', price: 189, salePrice: 149, stock: 15, size: '10', color: 'White', colorHex: '#f8f8f8', images: [{ id: '1-2', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'White size 10', width: 600, height: 600 }] },
+      { id: 'v1-6', name: 'White / 11', sku: 'AMQ-WHT-11', price: 189, salePrice: 149, stock: 9, size: '11', color: 'White', colorHex: '#f8f8f8', images: [{ id: '1-2', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'White size 11', width: 600, height: 600 }] },
+      { id: 'v1-7', name: 'Red / 10', sku: 'AMQ-RED-10', price: 189, salePrice: 149, stock: 4, size: '10', color: 'Red', colorHex: '#dc2626', images: [{ id: '1-3', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Red size 10', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r1-1', userId: 'u1', userName: 'Alex M.', rating: 5, title: 'Best sneakers ever!', comment: 'The comfort level is unreal. Wore them all day with zero fatigue. The cushioning adapts to your stride perfectly.', createdAt: '2025-01-15', verified: true },
@@ -54,15 +54,15 @@ const baseProducts: Product[] = [
     tags: ['sneakers', 'running'],
     featured: true,
     images: [
-      { id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d030c71347?w=600&h=600&fit=crop', alt: 'Ultraboost Nova front', width: 600, height: 600 },
-      { id: '2-2', url: 'https://images.unsplash.com/photo-1600185365926-3a2d3a6f7c31?w=600&h=600&fit=crop', alt: 'Ultraboost Nova side', width: 600, height: 600 },
+      { id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop', alt: 'Ultraboost Nova front', width: 600, height: 600 },
+      { id: '2-2', url: 'https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=600&h=600&fit=crop', alt: 'Ultraboost Nova side', width: 600, height: 600 },
       { id: '2-3', url: 'https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop', alt: 'Ultraboost Nova detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v2-1', name: 'Core Black / 9', sku: 'UB-UBLK-9', price: 179, stock: 14, size: '9', color: 'Black', colorHex: '#111', images: [{ id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d030c71347?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
-      { id: 'v2-2', name: 'Core Black / 10', sku: 'UB-UBLK-10', price: 179, stock: 11, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d030c71347?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
-      { id: 'v2-3', name: 'Core Black / 11', sku: 'UB-UBLK-11', price: 179, stock: 7, size: '11', color: 'Black', colorHex: '#111', images: [{ id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d030c71347?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
-      { id: 'v2-4', name: 'Cloud White / 10', sku: 'UB-UCWH-10', price: 179, stock: 9, size: '10', color: 'White', colorHex: '#f8f8f8', images: [{ id: '2-2', url: 'https://images.unsplash.com/photo-1600185365926-3a2d3a6f7c31?w=600&h=600&fit=crop', alt: 'White', width: 600, height: 600 }] },
+      { id: 'v2-1', name: 'Core Black / 9', sku: 'UB-UBLK-9', price: 179, stock: 14, size: '9', color: 'Black', colorHex: '#111', images: [{ id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
+      { id: 'v2-2', name: 'Core Black / 10', sku: 'UB-UBLK-10', price: 179, stock: 11, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
+      { id: 'v2-3', name: 'Core Black / 11', sku: 'UB-UBLK-11', price: 179, stock: 7, size: '11', color: 'Black', colorHex: '#111', images: [{ id: '2-1', url: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
+      { id: 'v2-4', name: 'Cloud White / 10', sku: 'UB-UCWH-10', price: 179, stock: 9, size: '10', color: 'White', colorHex: '#f8f8f8', images: [{ id: '2-2', url: 'https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=600&h=600&fit=crop', alt: 'White', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r2-1', userId: 'u5', userName: 'Chris D.', rating: 5, title: 'Best running shoe I have owned', comment: 'Energy return is insane. My 5K time improved by 30 seconds. Primeknit hugs your foot like a sock.', createdAt: '2025-02-01', verified: true },
@@ -86,14 +86,14 @@ const baseProducts: Product[] = [
     tags: ['phone', 'premium', 'tech'],
     featured: true,
     images: [
-      { id: '3-1', url: 'https://images.unsplash.com/photo-1695048133142-1a204f712b8b?w=600&h=600&fit=crop', alt: 'iPhone 16 Pro front', width: 600, height: 600 },
-      { id: '3-2', url: 'https://images.unsplash.com/photo-1592750475338-74b7b2102593?w=600&h=600&fit=crop', alt: 'iPhone 16 Pro back', width: 600, height: 600 },
+      { id: '3-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'iPhone 16 Pro front', width: 600, height: 600 },
+      { id: '3-2', url: 'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&h=600&fit=crop', alt: 'iPhone 16 Pro back', width: 600, height: 600 },
       { id: '3-3', url: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=600&fit=crop', alt: 'iPhone 16 Pro detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v3-1', name: 'Natural Titanium / 256GB', sku: 'IP16P-NT-256', price: 1199, stock: 20, size: '256GB', color: 'Titanium', colorHex: '#8B8682', images: [{ id: '3-1', url: 'https://images.unsplash.com/photo-1695048133142-1a204f712b8b?w=600&h=600&fit=crop', alt: 'Natural Titanium', width: 600, height: 600 }] },
-      { id: 'v3-2', name: 'Black Titanium / 256GB', sku: 'IP16P-BT-256', price: 1199, stock: 15, size: '256GB', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '3-1', url: 'https://images.unsplash.com/photo-1695048133142-1a204f712b8b?w=600&h=600&fit=crop', alt: 'Black Titanium', width: 600, height: 600 }] },
-      { id: 'v3-3', name: 'White Titanium / 512GB', sku: 'IP16P-WT-512', price: 1399, stock: 8, size: '512GB', color: 'White', colorHex: '#e5e5e5', images: [{ id: '3-2', url: 'https://images.unsplash.com/photo-1592750475338-74b7b2102593?w=600&h=600&fit=crop', alt: 'White Titanium', width: 600, height: 600 }] },
+      { id: 'v3-1', name: 'Natural Titanium / 256GB', sku: 'IP16P-NT-256', price: 1199, stock: 20, size: '256GB', color: 'Titanium', colorHex: '#8B8682', images: [{ id: '3-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'Natural Titanium', width: 600, height: 600 }] },
+      { id: 'v3-2', name: 'Black Titanium / 256GB', sku: 'IP16P-BT-256', price: 1199, stock: 15, size: '256GB', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '3-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'Black Titanium', width: 600, height: 600 }] },
+      { id: 'v3-3', name: 'White Titanium / 512GB', sku: 'IP16P-WT-512', price: 1399, stock: 8, size: '512GB', color: 'White', colorHex: '#e5e5e5', images: [{ id: '3-2', url: 'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&h=600&fit=crop', alt: 'White Titanium', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r3-1', userId: 'u7', userName: 'David R.', rating: 5, title: 'Best iPhone yet', comment: 'Camera system is absolutely incredible. The 5x zoom is a game-changer for photography. Battery lasts all day.', createdAt: '2025-03-01', verified: true },
@@ -119,13 +119,13 @@ const baseProducts: Product[] = [
     tags: ['phone', 'premium', 'sale'],
     featured: true,
     images: [
-      { id: '4-1', url: 'https://images.unsplash.com/photo-1610945415295-db7f4976c3d4?w=600&h=600&fit=crop', alt: 'Galaxy S24 Ultra front', width: 600, height: 600 },
-      { id: '4-2', url: 'https://images.unsplash.com/photo-1598327106026-d9521da673d7?w=600&h=600&fit=crop', alt: 'Galaxy S24 Ultra back', width: 600, height: 600 },
-      { id: '4-3', url: 'https://images.unsplash.com/photo-1585060544812-6b45942bb584?w=600&h=600&fit=crop', alt: 'Galaxy S24 Ultra S Pen', width: 600, height: 600 },
+      { id: '4-1', url: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=600&fit=crop', alt: 'Galaxy S24 Ultra front', width: 600, height: 600 },
+      { id: '4-2', url: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop', alt: 'Galaxy S24 Ultra back', width: 600, height: 600 },
+      { id: '4-3', url: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=600&fit=crop', alt: 'Galaxy S24 Ultra S Pen', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v4-1', name: 'Titanium Gray / 256GB', sku: 'GS24U-TG-256', price: 1299, salePrice: 1099, stock: 12, size: '256GB', color: 'Gray', colorHex: '#6b7280', images: [{ id: '4-1', url: 'https://images.unsplash.com/photo-1610945415295-db7f4976c3d4?w=600&h=600&fit=crop', alt: 'Titanium Gray', width: 600, height: 600 }] },
-      { id: 'v4-2', name: 'Titanium Black / 512GB', sku: 'GS24U-TB-512', price: 1419, salePrice: 1199, stock: 6, size: '512GB', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '4-1', url: 'https://images.unsplash.com/photo-1610945415295-db7f4976c3d4?w=600&h=600&fit=crop', alt: 'Titanium Black', width: 600, height: 600 }] },
+      { id: 'v4-1', name: 'Titanium Gray / 256GB', sku: 'GS24U-TG-256', price: 1299, salePrice: 1099, stock: 12, size: '256GB', color: 'Gray', colorHex: '#6b7280', images: [{ id: '4-1', url: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=600&fit=crop', alt: 'Titanium Gray', width: 600, height: 600 }] },
+      { id: 'v4-2', name: 'Titanium Black / 512GB', sku: 'GS24U-TB-512', price: 1419, salePrice: 1199, stock: 6, size: '512GB', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '4-1', url: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=600&fit=crop', alt: 'Titanium Black', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r4-1', userId: 'u10', userName: 'Ahmed S.', rating: 5, title: 'Galaxy AI is the future', comment: 'Circle to Search and Live Translate are incredibly useful. The 200MP camera delivers stunning detail.', createdAt: '2025-01-20', verified: true },
@@ -151,12 +151,12 @@ const baseProducts: Product[] = [
     featured: true,
     images: [
       { id: '5-1', url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop', alt: 'WH-1000XM6 front', width: 600, height: 600 },
-      { id: '5-2', url: 'https://images.unsplash.com/photo-1484704849700-f032d5265c49?w=600&h=600&fit=crop', alt: 'WH-1000XM6 side', width: 600, height: 600 },
-      { id: '5-3', url: 'https://images.unsplash.com/photo-1583394838121-a5a6f5a5b0f4?w=600&h=600&fit=crop', alt: 'WH-1000XM6 on ear', width: 600, height: 600 },
+      { id: '5-2', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'WH-1000XM6 side', width: 600, height: 600 },
+      { id: '5-3', url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop', alt: 'WH-1000XM6 on ear', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v5-1', name: 'Midnight Black', sku: 'WHMX6-MBK', price: 349, salePrice: 279, stock: 18, color: 'Black', colorHex: '#111', images: [{ id: '5-1', url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
-      { id: 'v5-2', name: 'Platinum Silver', sku: 'WHMX6-PS', price: 349, salePrice: 279, stock: 10, color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '5-2', url: 'https://images.unsplash.com/photo-1484704849700-f032d5265c49?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
+      { id: 'v5-2', name: 'Platinum Silver', sku: 'WHMX6-PS', price: 349, salePrice: 279, stock: 10, color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '5-2', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r5-1', userId: 'u12', userName: 'Rachel G.', rating: 5, title: 'ANC is incredible', comment: 'Blocks out everything. I use these for work-from-home calls and music. Best investment this year.', createdAt: '2025-02-14', verified: true },
@@ -181,12 +181,12 @@ const baseProducts: Product[] = [
     tags: ['headphones', 'audio'],
     featured: false,
     images: [
-      { id: '6-1', url: 'https://images.unsplash.com/photo-1484704849700-f032d5265c49?w=600&h=600&fit=crop', alt: 'WH-1000XM5 front', width: 600, height: 600 },
-      { id: '6-2', url: 'https://images.unsplash.com/photo-1583394838121-a5a6f5a5b0f4?w=600&h=600&fit=crop', alt: 'WH-1000XM5 side', width: 600, height: 600 },
+      { id: '6-1', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'WH-1000XM5 front', width: 600, height: 600 },
+      { id: '6-2', url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop', alt: 'WH-1000XM5 side', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v6-1', name: 'Black', sku: 'WHMX5-BK', price: 299, stock: 22, color: 'Black', colorHex: '#111', images: [{ id: '6-1', url: 'https://images.unsplash.com/photo-1484704849700-f032d5265c49?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
-      { id: 'v6-2', name: 'Silver', sku: 'WHMX5-SL', price: 299, stock: 15, color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '6-1', url: 'https://images.unsplash.com/photo-1484704849700-f032d5265c49?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
+      { id: 'v6-1', name: 'Black', sku: 'WHMX5-BK', price: 299, stock: 22, color: 'Black', colorHex: '#111', images: [{ id: '6-1', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
+      { id: 'v6-2', name: 'Silver', sku: 'WHMX5-SL', price: 299, stock: 15, color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '6-1', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r6-1', userId: 'u15', userName: 'Nathan F.', rating: 4, title: 'Still great value', comment: 'Not much different from the XM6 for most people. ANC is nearly identical. Save the ₹70.', createdAt: '2025-03-05', verified: true },
@@ -209,11 +209,11 @@ const baseProducts: Product[] = [
     tags: ['earbuds', 'audio', 'wireless'],
     featured: false,
     images: [
-      { id: '7-1', url: 'https://images.unsplash.com/photo-1590658264439-f5022a5b8a53?w=600&h=600&fit=crop', alt: 'Galaxy Buds3 Pro', width: 600, height: 600 },
-      { id: '7-2', url: 'https://images.unsplash.com/photo-1606220588913-b3aacb4d2f45?w=600&h=600&fit=crop', alt: 'Galaxy Buds3 Pro case', width: 600, height: 600 },
+      { id: '7-1', url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop', alt: 'Galaxy Buds3 Pro', width: 600, height: 600 },
+      { id: '7-2', url: 'https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop', alt: 'Galaxy Buds3 Pro case', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v7-1', name: 'Silver', sku: 'GB3P-SL', price: 189, stock: 25, color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '7-1', url: 'https://images.unsplash.com/photo-1590658264439-f5022a5b8a53?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
+      { id: 'v7-1', name: 'Silver', sku: 'GB3P-SL', price: 189, stock: 25, color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '7-1', url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r7-1', userId: 'u16', userName: 'Jessica L.', rating: 4, title: 'Great for Galaxy users', comment: 'Seamless pairing with Galaxy phones. ANC works well for the size. Wish bass was a bit punchier.', createdAt: '2025-01-25', verified: true },
@@ -237,15 +237,15 @@ const baseProducts: Product[] = [
     featured: true,
     images: [
       { id: '8-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Alpha Jacket front', width: 600, height: 600 },
-      { id: '8-2', url: 'https://images.unsplash.com/photo-1544923246-773079636a58?w=600&h=600&fit=crop', alt: 'Alpha Jacket detail', width: 600, height: 600 },
-      { id: '8-3', url: 'https://images.unsplash.com/photo-1543076447-215ad9ba9b5d?w=600&h=600&fit=crop', alt: 'Alpha Jacket back', width: 600, height: 600 },
+      { id: '8-2', url: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop', alt: 'Alpha Jacket detail', width: 600, height: 600 },
+      { id: '8-3', url: 'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&h=600&fit=crop', alt: 'Alpha Jacket back', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v8-1', name: 'TNF Black / S', sku: 'AJ-BLK-S', price: 299, stock: 8, size: 'S', color: 'Black', colorHex: '#111', images: [{ id: '8-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Black S', width: 600, height: 600 }] },
       { id: 'v8-2', name: 'TNF Black / M', sku: 'AJ-BLK-M', price: 299, stock: 12, size: 'M', color: 'Black', colorHex: '#111', images: [{ id: '8-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Black M', width: 600, height: 600 }] },
       { id: 'v8-3', name: 'TNF Black / L', sku: 'AJ-BLK-L', price: 299, stock: 10, size: 'L', color: 'Black', colorHex: '#111', images: [{ id: '8-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Black L', width: 600, height: 600 }] },
-      { id: 'v8-4', name: 'Asphalt Blue / M', sku: 'AJ-ABL-M', price: 299, stock: 5, size: 'M', color: 'Blue', colorHex: '#3b82f6', images: [{ id: '8-2', url: 'https://images.unsplash.com/photo-1544923246-773079636a58?w=600&h=600&fit=crop', alt: 'Blue M', width: 600, height: 600 }] },
-      { id: 'v8-5', name: 'Asphalt Blue / L', sku: 'AJ-ABL-L', price: 299, stock: 3, size: 'L', color: 'Blue', colorHex: '#3b82f6', images: [{ id: '8-2', url: 'https://images.unsplash.com/photo-1544923246-773079636a58?w=600&h=600&fit=crop', alt: 'Blue L', width: 600, height: 600 }] },
+      { id: 'v8-4', name: 'Asphalt Blue / M', sku: 'AJ-ABL-M', price: 299, stock: 5, size: 'M', color: 'Blue', colorHex: '#3b82f6', images: [{ id: '8-2', url: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop', alt: 'Blue M', width: 600, height: 600 }] },
+      { id: 'v8-5', name: 'Asphalt Blue / L', sku: 'AJ-ABL-L', price: 299, stock: 3, size: 'L', color: 'Blue', colorHex: '#3b82f6', images: [{ id: '8-2', url: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop', alt: 'Blue L', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r8-1', userId: 'u17', userName: 'Pat M.', rating: 5, title: 'Kept me dry in a downpour', comment: 'Tested in heavy rain and stayed completely dry. Breathability is legit — no clammy feeling inside.', createdAt: '2025-02-28', verified: true },
@@ -269,14 +269,14 @@ const baseProducts: Product[] = [
     tags: ['fleece', 'sustainable', 'casual'],
     featured: false,
     images: [
-      { id: '9-1', url: 'https://images.unsplash.com/photo-1609743522653-52354461eb23?w=600&h=600&fit=crop', alt: 'Better Sweater front', width: 600, height: 600 },
+      { id: '9-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Better Sweater front', width: 600, height: 600 },
       { id: '9-2', url: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop', alt: 'Better Sweater detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v9-1', name: 'New Navy / M', sku: 'BS-NNV-M', price: 139, stock: 20, size: 'M', color: 'Navy', colorHex: '#1e3a5f', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1609743522653-52354461eb23?w=600&h=600&fit=crop', alt: 'Navy M', width: 600, height: 600 }] },
-      { id: 'v9-2', name: 'New Navy / L', sku: 'BS-NNV-L', price: 139, stock: 18, size: 'L', color: 'Navy', colorHex: '#1e3a5f', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1609743522653-52354461eb23?w=600&h=600&fit=crop', alt: 'Navy L', width: 600, height: 600 }] },
-      { id: 'v9-3', name: 'Black / M', sku: 'BS-BLK-M', price: 139, stock: 15, size: 'M', color: 'Black', colorHex: '#111', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1609743522653-52354461eb23?w=600&h=600&fit=crop', alt: 'Black M', width: 600, height: 600 }] },
-      { id: 'v9-4', name: 'Black / L', sku: 'BS-BLK-L', price: 139, stock: 12, size: 'L', color: 'Black', colorHex: '#111', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1609743522653-52354461eb23?w=600&h=600&fit=crop', alt: 'Black L', width: 600, height: 600 }] },
+      { id: 'v9-1', name: 'New Navy / M', sku: 'BS-NNV-M', price: 139, stock: 20, size: 'M', color: 'Navy', colorHex: '#1e3a5f', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Navy M', width: 600, height: 600 }] },
+      { id: 'v9-2', name: 'New Navy / L', sku: 'BS-NNV-L', price: 139, stock: 18, size: 'L', color: 'Navy', colorHex: '#1e3a5f', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Navy L', width: 600, height: 600 }] },
+      { id: 'v9-3', name: 'Black / M', sku: 'BS-BLK-M', price: 139, stock: 15, size: 'M', color: 'Black', colorHex: '#111', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Black M', width: 600, height: 600 }] },
+      { id: 'v9-4', name: 'Black / L', sku: 'BS-BLK-L', price: 139, stock: 12, size: 'L', color: 'Black', colorHex: '#111', images: [{ id: '9-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Black L', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r9-1', userId: 'u19', userName: 'Kim J.', rating: 5, title: 'My go-to layer', comment: 'I have three of these in different colors. The recycled fleece is surprisingly soft and warm.', createdAt: '2025-01-10', verified: true },
@@ -330,12 +330,12 @@ const baseProducts: Product[] = [
     featured: true,
     images: [
       { id: '11-1', url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop', alt: 'Nebula Watch front', width: 600, height: 600 },
-      { id: '11-2', url: 'https://images.unsplash.com/photo-1546868871-af0de0ae72be?w=600&h=600&fit=crop', alt: 'Nebula Watch on wrist', width: 600, height: 600 },
+      { id: '11-2', url: 'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop', alt: 'Nebula Watch on wrist', width: 600, height: 600 },
       { id: '11-3', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'Nebula Watch detail', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v11-1', name: 'Silver / 45mm', sku: 'NW-SLV-45', price: 499, salePrice: 399, stock: 15, size: '45mm', color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '11-1', url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop', alt: 'Silver', width: 600, height: 600 }] },
-      { id: 'v11-2', name: 'Midnight / 45mm', sku: 'NW-MDN-45', price: 499, salePrice: 399, stock: 12, size: '45mm', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '11-2', url: 'https://images.unsplash.com/photo-1546868871-af0de0ae72be?w=600&h=600&fit=crop', alt: 'Midnight', width: 600, height: 600 }] },
+      { id: 'v11-2', name: 'Midnight / 45mm', sku: 'NW-MDN-45', price: 499, salePrice: 399, stock: 12, size: '45mm', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '11-2', url: 'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop', alt: 'Midnight', width: 600, height: 600 }] },
       { id: 'v11-3', name: 'Starlight / 41mm', sku: 'NW-STL-41', price: 449, salePrice: 359, stock: 10, size: '41mm', color: 'Gold', colorHex: '#d4a574', images: [{ id: '11-3', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'Starlight', width: 600, height: 600 }] },
     ],
     reviews: [
@@ -389,7 +389,7 @@ const baseProducts: Product[] = [
     featured: false,
     images: [
       { id: '13-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'Flak 2.0 XL front', width: 600, height: 600 },
-      { id: '13-2', url: 'https://images.unsplash.com/photo-1577803645773-f3de5750683d?w=600&h=600&fit=crop', alt: 'Flak 2.0 XL side', width: 600, height: 600 },
+      { id: '13-2', url: 'https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=600&h=600&fit=crop', alt: 'Flak 2.0 XL side', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v13-1', name: 'Matte Black / Prizm Black', sku: 'FL2-MBK-PB', price: 163, stock: 16, color: 'Black', colorHex: '#111', images: [{ id: '13-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'Black/Prizm', width: 600, height: 600 }] },
@@ -416,12 +416,12 @@ const baseProducts: Product[] = [
     featured: true,
     images: [
       { id: '14-1', url: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop', alt: 'Flux Backpack front', width: 600, height: 600 },
-      { id: '14-2', url: 'https://images.unsplash.com/photo-1581605405669-fcdf81165a66?w=600&h=600&fit=crop', alt: 'Flux Backpack open', width: 600, height: 600 },
-      { id: '14-3', url: 'https://images.unsplash.com/photo-1622560480605-d83c85b753c2?w=600&h=600&fit=crop', alt: 'Flux Backpack side', width: 600, height: 600 },
+      { id: '14-2', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Flux Backpack open', width: 600, height: 600 },
+      { id: '14-3', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Flux Backpack side', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v14-1', name: 'Black', sku: 'FB-BLK', price: 149, stock: 30, color: 'Black', colorHex: '#111', images: [{ id: '14-1', url: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
-      { id: 'v14-2', name: 'Navajo White', sku: 'FB-NJW', price: 149, stock: 12, color: 'Cream', colorHex: '#f5f0e8', images: [{ id: '14-2', url: 'https://images.unsplash.com/photo-1581605405669-fcdf81165a66?w=600&h=600&fit=crop', alt: 'Cream', width: 600, height: 600 }] },
+      { id: 'v14-2', name: 'Navajo White', sku: 'FB-NJW', price: 149, stock: 12, color: 'Cream', colorHex: '#f5f0e8', images: [{ id: '14-2', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Cream', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r14-1', userId: 'u25', userName: 'Priya S.', rating: 5, title: 'Perfect travel backpack', comment: 'Everything has its place. USB-C charging saved me at the airport. Fits under airline seats easily.', createdAt: '2025-01-18', verified: true },
@@ -445,12 +445,12 @@ const baseProducts: Product[] = [
     tags: ['backpack', 'sustainable', 'outdoor'],
     featured: false,
     images: [
-      { id: '15-1', url: 'https://images.unsplash.com/photo-1581605405669-fcdf81165a66?w=600&h=600&fit=crop', alt: 'Trail Backpack front', width: 600, height: 600 },
-      { id: '15-2', url: 'https://images.unsplash.com/photo-1622560480605-d83c85b753c2?w=600&h=600&fit=crop', alt: 'Trail Backpack side', width: 600, height: 600 },
+      { id: '15-1', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Trail Backpack front', width: 600, height: 600 },
+      { id: '15-2', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Trail Backpack side', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v15-1', name: 'Forge Grey', sku: 'TB-FGR', price: 99, stock: 35, color: 'Gray', colorHex: '#6b7280', images: [{ id: '15-1', url: 'https://images.unsplash.com/photo-1581605405669-fcdf81165a66?w=600&h=600&fit=crop', alt: 'Forge Grey', width: 600, height: 600 }] },
-      { id: 'v15-2', name: 'Black', sku: 'TB-BLK', price: 99, stock: 28, color: 'Black', colorHex: '#111', images: [{ id: '15-1', url: 'https://images.unsplash.com/photo-1581605405669-fcdf81165a66?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
+      { id: 'v15-1', name: 'Forge Grey', sku: 'TB-FGR', price: 99, stock: 35, color: 'Gray', colorHex: '#6b7280', images: [{ id: '15-1', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Forge Grey', width: 600, height: 600 }] },
+      { id: 'v15-2', name: 'Black', sku: 'TB-BLK', price: 99, stock: 28, color: 'Black', colorHex: '#111', images: [{ id: '15-1', url: 'https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&h=600&fit=crop', alt: 'Black', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r15-1', userId: 'u27', userName: 'Nina W.', rating: 4, title: 'Great day pack', comment: 'Perfect for day hikes. Rain cover is a nice bonus. Recycled material feels surprisingly tough.', createdAt: '2025-01-05', verified: true },
@@ -474,13 +474,13 @@ const baseProducts: Product[] = [
     featured: true,
     images: [
       { id: '16-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Classic Boot front', width: 600, height: 600 },
-      { id: '16-2', url: 'https://images.unsplash.com/photo-1605812858837-18c975f1d5c5?w=600&h=600&fit=crop', alt: 'Classic Boot side', width: 600, height: 600 },
+      { id: '16-2', url: 'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop', alt: 'Classic Boot side', width: 600, height: 600 },
       { id: '16-3', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Classic Boot detail', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v16-1', name: 'Brown / 9', sku: 'CLB-BRN-9', price: 229, stock: 8, size: '9', color: 'Brown', colorHex: '#92400e', images: [{ id: '16-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Brown 9', width: 600, height: 600 }] },
       { id: 'v16-2', name: 'Brown / 10', sku: 'CLB-BRN-10', price: 229, stock: 6, size: '10', color: 'Brown', colorHex: '#92400e', images: [{ id: '16-1', url: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&h=600&fit=crop', alt: 'Brown 10', width: 600, height: 600 }] },
-      { id: 'v16-3', name: 'Black / 10', sku: 'CLB-BLK-10', price: 229, stock: 5, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '16-2', url: 'https://images.unsplash.com/photo-1605812858837-18c975f1d5c5?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
+      { id: 'v16-3', name: 'Black / 10', sku: 'CLB-BLK-10', price: 229, stock: 5, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '16-2', url: 'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r16-1', userId: 'u28', userName: 'Carlos M.', rating: 5, title: 'Boots for life', comment: 'Goodyear welt means these can be resoled forever. Broke in after 2 weeks. Worth every penny.', createdAt: '2025-03-10', verified: true },
@@ -504,13 +504,13 @@ const baseProducts: Product[] = [
     tags: ['sneakers', 'heritage', 'premium'],
     featured: true,
     images: [
-      { id: '17-1', url: 'https://images.unsplash.com/photo-1595950653106-4c717e2be3d4?w=600&h=600&fit=crop', alt: '990v6 front', width: 600, height: 600 },
-      { id: '17-2', url: 'https://images.unsplash.com/photo-1584735175315-9d5df9b77e79?w=600&h=600&fit=crop', alt: '990v6 side', width: 600, height: 600 },
+      { id: '17-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: '990v6 front', width: 600, height: 600 },
+      { id: '17-2', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: '990v6 side', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v17-1', name: 'Grey / 9', sku: '990-GRY-9', price: 199, stock: 7, size: '9', color: 'Gray', colorHex: '#6b7280', images: [{ id: '17-1', url: 'https://images.unsplash.com/photo-1595950653106-4c717e2be3d4?w=600&h=600&fit=crop', alt: 'Grey 9', width: 600, height: 600 }] },
-      { id: 'v17-2', name: 'Grey / 10', sku: '990-GRY-10', price: 199, stock: 5, size: '10', color: 'Gray', colorHex: '#6b7280', images: [{ id: '17-1', url: 'https://images.unsplash.com/photo-1595950653106-4c717e2be3d4?w=600&h=600&fit=crop', alt: 'Grey 10', width: 600, height: 600 }] },
-      { id: 'v17-3', name: 'Grey / 11', sku: '990-GRY-11', price: 199, stock: 4, size: '11', color: 'Gray', colorHex: '#6b7280', images: [{ id: '17-1', url: 'https://images.unsplash.com/photo-1595950653106-4c717e2be3d4?w=600&h=600&fit=crop', alt: 'Grey 11', width: 600, height: 600 }] },
+      { id: 'v17-1', name: 'Grey / 9', sku: '990-GRY-9', price: 199, stock: 7, size: '9', color: 'Gray', colorHex: '#6b7280', images: [{ id: '17-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Grey 9', width: 600, height: 600 }] },
+      { id: 'v17-2', name: 'Grey / 10', sku: '990-GRY-10', price: 199, stock: 5, size: '10', color: 'Gray', colorHex: '#6b7280', images: [{ id: '17-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Grey 10', width: 600, height: 600 }] },
+      { id: 'v17-3', name: 'Grey / 11', sku: '990-GRY-11', price: 199, stock: 4, size: '11', color: 'Gray', colorHex: '#6b7280', images: [{ id: '17-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Grey 11', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r17-1', userId: 'u30', userName: 'Leo F.', rating: 5, title: 'Timeless classic', comment: 'The 990 never goes out of style. Made in USA quality you can feel. My 4th pair over the years.', createdAt: '2025-02-28', verified: true },
@@ -534,12 +534,12 @@ const baseProducts: Product[] = [
     tags: ['sneakers', 'running', 'sale'],
     featured: false,
     images: [
-      { id: '18-1', url: 'https://images.unsplash.com/photo-1584735175315-9d5df9b77e79?w=600&h=600&fit=crop', alt: 'HOVR Phantom 3 front', width: 600, height: 600 },
-      { id: '18-2', url: 'https://images.unsplash.com/photo-1600185365483-26d7a4d0883e?w=600&h=600&fit=crop', alt: 'HOVR Phantom 3 side', width: 600, height: 600 },
+      { id: '18-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'HOVR Phantom 3 front', width: 600, height: 600 },
+      { id: '18-2', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'HOVR Phantom 3 side', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v18-1', name: 'Black / 10', sku: 'HP3-BLK-10', price: 159, salePrice: 119, stock: 14, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '18-1', url: 'https://images.unsplash.com/photo-1584735175315-9d5df9b77e79?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
-      { id: 'v18-2', name: 'White / 10', sku: 'HP3-WHT-10', price: 159, salePrice: 119, stock: 9, size: '10', color: 'White', colorHex: '#f8f8f8', images: [{ id: '18-2', url: 'https://images.unsplash.com/photo-1600185365483-26d7a4d0883e?w=600&h=600&fit=crop', alt: 'White 10', width: 600, height: 600 }] },
+      { id: 'v18-1', name: 'Black / 10', sku: 'HP3-BLK-10', price: 159, salePrice: 119, stock: 14, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '18-1', url: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
+      { id: 'v18-2', name: 'White / 10', sku: 'HP3-WHT-10', price: 159, salePrice: 119, stock: 9, size: '10', color: 'White', colorHex: '#f8f8f8', images: [{ id: '18-2', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'White 10', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r18-1', userId: 'u31', userName: 'Marcus L.', rating: 4, title: 'Great running shoe', comment: 'HOVR cushioning really does feel zero gravity. Connected features via MapMyRun are a nice touch.', createdAt: '2025-01-12', verified: true },
@@ -562,14 +562,14 @@ const baseProducts: Product[] = [
     tags: ['sneakers', 'basketball', 'iconic', 'limited'],
     featured: true,
     images: [
-      { id: '19-1', url: 'https://images.unsplash.com/photo-1600185365483-26d7a4d0883e?w=600&h=600&fit=crop', alt: 'Retro 1 High front', width: 600, height: 600 },
+      { id: '19-1', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'Retro 1 High front', width: 600, height: 600 },
       { id: '19-2', url: 'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop', alt: 'Retro 1 High side', width: 600, height: 600 },
       { id: '19-3', url: 'https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop', alt: 'Retro 1 High detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v19-1', name: 'Chicago / 10', sku: 'R1-CHI-10', price: 180, stock: 3, size: '10', color: 'Red', colorHex: '#dc2626', images: [{ id: '19-1', url: 'https://images.unsplash.com/photo-1600185365483-26d7a4d0883e?w=600&h=600&fit=crop', alt: 'Chicago 10', width: 600, height: 600 }] },
+      { id: 'v19-1', name: 'Chicago / 10', sku: 'R1-CHI-10', price: 180, stock: 3, size: '10', color: 'Red', colorHex: '#dc2626', images: [{ id: '19-1', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'Chicago 10', width: 600, height: 600 }] },
       { id: 'v19-2', name: 'Royal Blue / 10', sku: 'R1-RBL-10', price: 180, stock: 5, size: '10', color: 'Blue', colorHex: '#3b82f6', images: [{ id: '19-2', url: 'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop', alt: 'Royal Blue 10', width: 600, height: 600 }] },
-      { id: 'v19-3', name: 'Bred / 11', sku: 'R1-BRD-11', price: 180, stock: 2, size: '11', color: 'Black', colorHex: '#111', images: [{ id: '19-1', url: 'https://images.unsplash.com/photo-1600185365483-26d7a4d0883e?w=600&h=600&fit=crop', alt: 'Bred 11', width: 600, height: 600 }] },
+      { id: 'v19-3', name: 'Bred / 11', sku: 'R1-BRD-11', price: 180, stock: 2, size: '11', color: 'Black', colorHex: '#111', images: [{ id: '19-1', url: 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&h=600&fit=crop', alt: 'Bred 11', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r19-1', userId: 'u32', userName: 'DeShawn J.', rating: 5, title: 'Grail status', comment: 'Finally copped the Chicagos. Quality is incredible. Leather is buttery smooth. A real collector piece.', createdAt: '2025-02-14', verified: true },
@@ -594,12 +594,12 @@ const baseProducts: Product[] = [
     featured: false,
     images: [
       { id: '20-1', url: 'https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop', alt: 'Suede Classic front', width: 600, height: 600 },
-      { id: '20-2', url: 'https://images.unsplash.com/photo-1608231387042-66d030c71347?w=600&h=600&fit=crop', alt: 'Suede Classic side', width: 600, height: 600 },
+      { id: '20-2', url: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop', alt: 'Suede Classic side', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v20-1', name: 'Black / 9', sku: 'SC-BLK-9', price: 85, stock: 30, size: '9', color: 'Black', colorHex: '#111', images: [{ id: '20-1', url: 'https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop', alt: 'Black 9', width: 600, height: 600 }] },
       { id: 'v20-2', name: 'Black / 10', sku: 'SC-BLK-10', price: 85, stock: 25, size: '10', color: 'Black', colorHex: '#111', images: [{ id: '20-1', url: 'https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
-      { id: 'v20-3', name: 'Navy / 10', sku: 'SC-NVY-10', price: 85, stock: 20, size: '10', color: 'Navy', colorHex: '#1e3a5f', images: [{ id: '20-2', url: 'https://images.unsplash.com/photo-1608231387042-66d030c71347?w=600&h=600&fit=crop', alt: 'Navy 10', width: 600, height: 600 }] },
+      { id: 'v20-3', name: 'Navy / 10', sku: 'SC-NVY-10', price: 85, stock: 20, size: '10', color: 'Navy', colorHex: '#1e3a5f', images: [{ id: '20-2', url: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop', alt: 'Navy 10', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r20-1', userId: 'u34', userName: 'Tyler R.', rating: 4, title: 'Classic at a great price', comment: 'You cannot go wrong with the Suede. Simple, stylish, and affordable. Suede picks up dirt though.', createdAt: '2025-01-08', verified: true },
@@ -622,13 +622,13 @@ const baseProducts: Product[] = [
     tags: ['jeans', 'classic', 'denim'],
     featured: true,
     images: [
-      { id: '21-1', url: 'https://images.unsplash.com/photo-1542272604-99787a837e4c?w=600&h=600&fit=crop', alt: '501 Jeans front', width: 600, height: 600 },
-      { id: '21-2', url: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3b68?w=600&h=600&fit=crop', alt: '501 Jeans detail', width: 600, height: 600 },
+      { id: '21-1', url: 'https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600&h=600&fit=crop', alt: '501 Jeans front', width: 600, height: 600 },
+      { id: '21-2', url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop', alt: '501 Jeans detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v21-1', name: 'Stonewash / 30x30', sku: '501-SW-30', price: 89, stock: 40, size: '30', color: 'Blue', colorHex: '#60a5fa', images: [{ id: '21-1', url: 'https://images.unsplash.com/photo-1542272604-99787a837e4c?w=600&h=600&fit=crop', alt: 'Stonewash 30', width: 600, height: 600 }] },
-      { id: 'v21-2', name: 'Stonewash / 32x30', sku: '501-SW-32', price: 89, stock: 35, size: '32', color: 'Blue', colorHex: '#60a5fa', images: [{ id: '21-1', url: 'https://images.unsplash.com/photo-1542272604-99787a837e4c?w=600&h=600&fit=crop', alt: 'Stonewash 32', width: 600, height: 600 }] },
-      { id: 'v21-3', name: 'Black / 32x30', sku: '501-BLK-32', price: 89, stock: 28, size: '32', color: 'Black', colorHex: '#111', images: [{ id: '21-2', url: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3b68?w=600&h=600&fit=crop', alt: 'Black 32', width: 600, height: 600 }] },
+      { id: 'v21-1', name: 'Stonewash / 30x30', sku: '501-SW-30', price: 89, stock: 40, size: '30', color: 'Blue', colorHex: '#60a5fa', images: [{ id: '21-1', url: 'https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600&h=600&fit=crop', alt: 'Stonewash 30', width: 600, height: 600 }] },
+      { id: 'v21-2', name: 'Stonewash / 32x30', sku: '501-SW-32', price: 89, stock: 35, size: '32', color: 'Blue', colorHex: '#60a5fa', images: [{ id: '21-1', url: 'https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600&h=600&fit=crop', alt: 'Stonewash 32', width: 600, height: 600 }] },
+      { id: 'v21-3', name: 'Black / 32x30', sku: '501-BLK-32', price: 89, stock: 28, size: '32', color: 'Black', colorHex: '#111', images: [{ id: '21-2', url: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop', alt: 'Black 32', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r21-1', userId: 'u35', userName: 'Diego V.', rating: 5, title: 'Never going back', comment: 'Bought my first pair 5 years ago and they only got better. Just bought my 3rd pair. Timeless.', createdAt: '2025-02-18', verified: true },
@@ -652,11 +652,11 @@ const baseProducts: Product[] = [
     featured: false,
     images: [
       { id: '22-1', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'Orbit Ring front', width: 600, height: 600 },
-      { id: '22-2', url: 'https://images.unsplash.com/photo-1603560739443-0f9f5ea5c3c4?w=600&h=600&fit=crop', alt: 'Orbit Ring on finger', width: 600, height: 600 },
+      { id: '22-2', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Orbit Ring on finger', width: 600, height: 600 },
     ],
     variants: [
       { id: 'v22-1', name: 'Brushed Silver / 9', sku: 'OR-SLV-9', price: 299, stock: 12, size: '9', color: 'Silver', colorHex: '#c0c0c0', images: [{ id: '22-1', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'Silver 9', width: 600, height: 600 }] },
-      { id: 'v22-2', name: 'Matte Black / 10', sku: 'OR-MBK-10', price: 299, stock: 8, size: '10', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '22-2', url: 'https://images.unsplash.com/photo-1603560739443-0f9f5ea5c3c4?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
+      { id: 'v22-2', name: 'Matte Black / 10', sku: 'OR-MBK-10', price: 299, stock: 8, size: '10', color: 'Black', colorHex: '#1a1a1a', images: [{ id: '22-2', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Black 10', width: 600, height: 600 }] },
       { id: 'v22-3', name: 'Gold / 9', sku: 'OR-GLD-9', price: 329, stock: 6, size: '9', color: 'Gold', colorHex: '#d4a574', images: [{ id: '22-1', url: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop', alt: 'Gold 9', width: 600, height: 600 }] },
     ],
     reviews: [
@@ -680,13 +680,13 @@ const baseProducts: Product[] = [
     tags: ['laptop', 'premium', 'tech'],
     featured: true,
     images: [
-      { id: '23-1', url: 'https://images.unsplash.com/photo-1517336714731-4898ebb3ac22?w=600&h=600&fit=crop', alt: 'MacBook Air M4 front', width: 600, height: 600 },
-      { id: '23-2', url: 'https://images.unsplash.com/photo-1611186871344-b1ceafd6b69a?w=600&h=600&fit=crop', alt: 'MacBook Air M4 open', width: 600, height: 600 },
+      { id: '23-1', url: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=600&fit=crop', alt: 'MacBook Air M4 front', width: 600, height: 600 },
+      { id: '23-2', url: 'https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=600&h=600&fit=crop', alt: 'MacBook Air M4 open', width: 600, height: 600 },
       { id: '23-3', url: 'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&h=600&fit=crop', alt: 'MacBook Air M4 detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v23-1', name: 'Midnight / 16GB / 256GB', sku: 'MBA-M4-MD-256', price: 1199, stock: 11, size: '256GB', color: 'Midnight', colorHex: '#1e293b', images: [{ id: '23-1', url: 'https://images.unsplash.com/photo-1517336714731-4898ebb3ac22?w=600&h=600&fit=crop', alt: 'Midnight 256GB', width: 600, height: 600 }] },
-      { id: 'v23-2', name: 'Starlight / 16GB / 512GB', sku: 'MBA-M4-SL-512', price: 1399, stock: 7, size: '512GB', color: 'Gold', colorHex: '#d4a574', images: [{ id: '23-2', url: 'https://images.unsplash.com/photo-1611186871344-b1ceafd6b69a?w=600&h=600&fit=crop', alt: 'Starlight 512GB', width: 600, height: 600 }] },
+      { id: 'v23-1', name: 'Midnight / 16GB / 256GB', sku: 'MBA-M4-MD-256', price: 1199, stock: 11, size: '256GB', color: 'Midnight', colorHex: '#1e293b', images: [{ id: '23-1', url: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=600&fit=crop', alt: 'Midnight 256GB', width: 600, height: 600 }] },
+      { id: 'v23-2', name: 'Starlight / 16GB / 512GB', sku: 'MBA-M4-SL-512', price: 1399, stock: 7, size: '512GB', color: 'Gold', colorHex: '#d4a574', images: [{ id: '23-2', url: 'https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=600&h=600&fit=crop', alt: 'Starlight 512GB', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r23-1', userId: 'u37', userName: 'Sarah L.', rating: 5, title: 'Best laptop I have ever used', comment: 'M4 chip is insanely fast. Battery lasts my entire workday plus the evening. Silent and beautiful.', createdAt: '2025-03-08', verified: true },
@@ -710,12 +710,12 @@ const baseProducts: Product[] = [
     tags: ['tablet', 'premium', 'ai'],
     featured: false,
     images: [
-      { id: '24-1', url: 'https://images.unsplash.com/photo-1544244015-0df4b5089a64?w=600&h=600&fit=crop', alt: 'Galaxy Tab S10 Ultra front', width: 600, height: 600 },
+      { id: '24-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Galaxy Tab S10 Ultra front', width: 600, height: 600 },
       { id: '24-2', url: 'https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=600&h=600&fit=crop', alt: 'Galaxy Tab S10 Ultra with S Pen', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v24-1', name: 'Gray / 256GB', sku: 'GT10U-GR-256', price: 1199, stock: 9, size: '256GB', color: 'Gray', colorHex: '#6b7280', images: [{ id: '24-1', url: 'https://images.unsplash.com/photo-1544244015-0df4b5089a64?w=600&h=600&fit=crop', alt: 'Gray 256GB', width: 600, height: 600 }] },
-      { id: 'v24-2', name: 'Gray / 512GB', sku: 'GT10U-GR-512', price: 1399, stock: 5, size: '512GB', color: 'Gray', colorHex: '#6b7280', images: [{ id: '24-1', url: 'https://images.unsplash.com/photo-1544244015-0df4b5089a64?w=600&h=600&fit=crop', alt: 'Gray 512GB', width: 600, height: 600 }] },
+      { id: 'v24-1', name: 'Gray / 256GB', sku: 'GT10U-GR-256', price: 1199, stock: 9, size: '256GB', color: 'Gray', colorHex: '#6b7280', images: [{ id: '24-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Gray 256GB', width: 600, height: 600 }] },
+      { id: 'v24-2', name: 'Gray / 512GB', sku: 'GT10U-GR-512', price: 1399, stock: 5, size: '512GB', color: 'Gray', colorHex: '#6b7280', images: [{ id: '24-1', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop', alt: 'Gray 512GB', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r24-1', userId: 'u39', userName: 'Hassan A.', rating: 4, title: 'Almost replaced my laptop', comment: 'Great for drawing with S Pen and media consumption. Galaxy AI transcription is surprisingly useful.', createdAt: '2025-01-30', verified: true },
@@ -739,12 +739,12 @@ const baseProducts: Product[] = [
     tags: ['jacket', 'waterproof', 'trending', 'sale'],
     featured: true,
     images: [
-      { id: '25-1', url: 'https://images.unsplash.com/photo-1551028719-017410ed4c34?w=600&h=600&fit=crop', alt: 'Apex Alpine Shell Jacket front', width: 600, height: 600 },
+      { id: '25-1', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Apex Alpine Shell Jacket front', width: 600, height: 600 },
       { id: '25-2', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Apex Alpine Shell Jacket detail', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v25-1', name: 'Obsidian Black / M', sku: 'AAS-BLK-M', price: 299, salePrice: 249, stock: 12, size: 'M', color: 'Black', colorHex: '#111', images: [{ id: '25-1', url: 'https://images.unsplash.com/photo-1551028719-017410ed4c34?w=600&h=600&fit=crop', alt: 'Black Medium', width: 600, height: 600 }] },
-      { id: 'v25-2', name: 'Obsidian Black / L', sku: 'AAS-BLK-L', price: 299, salePrice: 249, stock: 9, size: 'L', color: 'Black', colorHex: '#111', images: [{ id: '25-1', url: 'https://images.unsplash.com/photo-1551028719-017410ed4c34?w=600&h=600&fit=crop', alt: 'Black Large', width: 600, height: 600 }] },
+      { id: 'v25-1', name: 'Obsidian Black / M', sku: 'AAS-BLK-M', price: 299, salePrice: 249, stock: 12, size: 'M', color: 'Black', colorHex: '#111', images: [{ id: '25-1', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Black Medium', width: 600, height: 600 }] },
+      { id: 'v25-2', name: 'Obsidian Black / L', sku: 'AAS-BLK-L', price: 299, salePrice: 249, stock: 9, size: 'L', color: 'Black', colorHex: '#111', images: [{ id: '25-1', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Black Large', width: 600, height: 600 }] },
       { id: 'v25-3', name: 'Cobalt Blue / M', sku: 'AAS-BLU-M', price: 299, salePrice: 249, stock: 7, size: 'M', color: 'Blue', colorHex: '#2563eb', images: [{ id: '25-2', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Blue Medium', width: 600, height: 600 }] },
       { id: 'v25-4', name: 'Cobalt Blue / XL', sku: 'AAS-BLU-XL', price: 299, salePrice: 249, stock: 5, size: 'XL', color: 'Blue', colorHex: '#2563eb', images: [{ id: '25-2', url: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=600&fit=crop', alt: 'Blue XL', width: 600, height: 600 }] },
     ],
@@ -769,12 +769,12 @@ const baseProducts: Product[] = [
     tags: ['backpack', 'travel', 'trending'],
     featured: true,
     images: [
-      { id: '26-1', url: 'https://images.unsplash.com/photo-1553062407-2a8f5b72f760?w=600&h=600&fit=crop', alt: 'Nomad 28L Backpack front', width: 600, height: 600 },
-      { id: '26-2', url: 'https://images.unsplash.com/photo-1622560480609-d83cc13e9ba0?w=600&h=600&fit=crop', alt: 'Nomad 28L Backpack side', width: 600, height: 600 },
+      { id: '26-1', url: 'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop', alt: 'Nomad 28L Backpack front', width: 600, height: 600 },
+      { id: '26-2', url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop', alt: 'Nomad 28L Backpack side', width: 600, height: 600 },
     ],
     variants: [
-      { id: 'v26-1', name: 'Matte Black / 28L', sku: 'NMD-BLK-28L', price: 165, stock: 18, size: '28L', color: 'Black', colorHex: '#18181b', images: [{ id: '26-1', url: 'https://images.unsplash.com/photo-1553062407-2a8f5b72f760?w=600&h=600&fit=crop', alt: 'Black 28L', width: 600, height: 600 }] },
-      { id: 'v26-2', name: 'Forest Green / 28L', sku: 'NMD-GRN-28L', price: 165, stock: 10, size: '28L', color: 'Green', colorHex: '#059669', images: [{ id: '26-2', url: 'https://images.unsplash.com/photo-1622560480609-d83cc13e9ba0?w=600&h=600&fit=crop', alt: 'Green 28L', width: 600, height: 600 }] },
+      { id: 'v26-1', name: 'Matte Black / 28L', sku: 'NMD-BLK-28L', price: 165, stock: 18, size: '28L', color: 'Black', colorHex: '#18181b', images: [{ id: '26-1', url: 'https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&h=600&fit=crop', alt: 'Black 28L', width: 600, height: 600 }] },
+      { id: 'v26-2', name: 'Forest Green / 28L', sku: 'NMD-GRN-28L', price: 165, stock: 10, size: '28L', color: 'Green', colorHex: '#059669', images: [{ id: '26-2', url: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=600&fit=crop', alt: 'Green 28L', width: 600, height: 600 }] },
     ],
     reviews: [
       { id: 'r26-1', userId: 'u41', userName: 'Ananya S.', rating: 5, title: 'Ideal daily & flight pack', comment: 'Holds my MacBook, camera cube, and weekend clothes without losing its sleek shape.', createdAt: '2025-03-04', verified: true },
