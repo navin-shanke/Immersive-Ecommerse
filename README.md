@@ -12,6 +12,15 @@
 [![Three.js](https://img.shields.io/badge/Three.js-0.184-black?logo=threedotjs)](https://threejs.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
 [![Razorpay](https://img.shields.io/badge/Razorpay-Payments-02042B)](https://razorpay.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-immersive--ecommerse.vercel.app-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://immersive-ecommerse.vercel.app)
+
+<br />
+
+<a href="https://immersive-ecommerse.vercel.app">
+  <img src="docs/screenshots/demo.gif" alt="Immersive E-Commerce Live Demo" width="860" />
+</a>
+
+> **Live Production App:** [immersive-ecommerse.vercel.app](https://immersive-ecommerse.vercel.app)
 
 </div>
 
