@@ -14,6 +14,7 @@ import ProductRecommendations from '@/components/product/ProductRecommendations'
 import { useWishlistStore } from '@/stores/useWishlistStore';
 import { useUIStore } from '@/stores/useUIStore';
 import { Product } from '@/types/product';
+import { getProductById, getRelatedProducts, mockProducts } from '@/lib/data/products';
 import api from '@/lib/api';
 
 interface ApiProduct {
@@ -103,10 +104,16 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
 
   useEffect(() => {
     if (!productId) return;
+    const idToFind = productId;
+    const loadFallback = () => {
+      const local = getProductById(idToFind) || mockProducts.find((p) => p.slug === idToFind) || null;
+      setProduct(local);
+      setRelatedProducts(local ? getRelatedProducts(local.id) : []);
+    };
     async function fetchProduct() {
       try {
         setLoading(true);
-        const { data } = await api.get(`/products/${productId}`);
+        const { data } = await api.get(`/products/${idToFind}`);
         if (data.success && data.data?.product) {
           const transformed = transformProduct(data.data.product);
           setProduct(transformed);
@@ -118,7 +125,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
               const relatedRes = await api.get(`/products?category=${categoryId}&limit=8`);
               if (relatedRes.data.success && relatedRes.data.data?.products) {
                 const related = relatedRes.data.data.products
-                  .filter((p: ApiProduct) => p._id !== productId)
+                  .filter((p: ApiProduct) => p._id !== idToFind)
                   .map(transformProduct);
                 setRelatedProducts(related);
               }
@@ -126,9 +133,12 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
           } catch (relErr) {
             console.error('Failed to fetch related products:', relErr);
           }
+        } else {
+          loadFallback();
         }
       } catch (err) {
-        console.error('Failed to fetch product:', err);
+        console.error('Failed to fetch product, using demo catalog:', err);
+        loadFallback();
       } finally {
         setLoading(false);
       }
@@ -269,10 +279,10 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                   name: product.name,
                   category: product.category,
                   specs: {
-                    material: 'Premium materials',
-                    weight: '250g',
-                    dimensions: 'Standard fit',
-                    care: 'Follow care label',
+                    material: product.category === 'Electronics' ? 'Aerospace Titanium & Glass' : product.category === 'Outerwear' ? '3-Layer Ripstop Gore-Tex' : product.category === 'Bags' ? 'Ballistic Cordura Nylon' : 'Recycled Technical Knit',
+                    weight: product.category === 'Electronics' ? '221g' : product.category === 'Bags' ? '890g' : '310g',
+                    dimensions: selectedSize ? `Size ${selectedSize} · Ergonomic Contour` : 'Ergonomic Standard Fit',
+                    care: product.category === 'Electronics' ? 'Wipe with microfiber cloth' : 'Spot clean or gentle cold wash',
                   },
                 }}
                 selectedColor={selectedColor || undefined}

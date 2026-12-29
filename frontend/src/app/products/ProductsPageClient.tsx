@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 import ProductGrid from '@/components/product/ProductGrid';
 import ProductFilters from '@/components/product/ProductFilters';
 import { ProductFilters as FiltersType, Product } from '@/types/product';
+import { mockProducts, mockCategories } from '@/lib/data/products';
 import api from '@/lib/api';
 
 interface ApiProduct {
@@ -96,7 +97,7 @@ export default function ProductsPageClient() {
         const response = await api.get(`/products?${params.toString()}`);
         const data = response.data;
 
-        if (data.success && data.data?.products) {
+        if (data.success && data.data?.products?.length) {
           const transformed = data.data.products.map(transformProduct);
           setProducts(transformed);
 
@@ -104,10 +105,15 @@ export default function ProductsPageClient() {
           const uniqueCategories = Array.from(
             new Set(data.data.products.map((p: ApiProduct) => p.category?.name).filter(Boolean))
           ) as string[];
-          setCategories(uniqueCategories);
+          setCategories(uniqueCategories.length ? uniqueCategories : mockCategories);
+        } else {
+          setProducts(mockProducts);
+          setCategories(mockCategories);
         }
       } catch (error) {
-        console.error('Failed to fetch products:', error);
+        console.error('Failed to fetch products, using demo catalog:', error);
+        setProducts(mockProducts);
+        setCategories(mockCategories);
       } finally {
         setLoading(false);
       }

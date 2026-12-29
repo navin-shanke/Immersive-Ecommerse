@@ -44,17 +44,22 @@ function createBlobGeometry(segments: number = 64, options: BlobOptions = {}): T
 function getCategoryGeometry(category: string): THREE.BufferGeometry {
   switch (category.toLowerCase()) {
     case 'footwear':
-      // Elongated blob for shoes
+      // Elongated aerodynamic profile for shoes
       return createBlobGeometry(64, { scaleX: 1.4, scaleY: 0.7, scaleZ: 0.9, distortion: 0.2 });
+    case 'outerwear':
+    case 'apparel':
     case 'clothing':
-      // Flowing fabric-like shape
-      return createBlobGeometry(64, { scaleX: 0.9, scaleY: 1.2, scaleZ: 1.1, distortion: 0.15 });
+      // Tailored vertical drape silhouette
+      return createBlobGeometry(64, { scaleX: 0.95, scaleY: 1.25, scaleZ: 0.85, distortion: 0.14 });
+    case 'bags':
+      // Structured pack silhouette
+      return createBlobGeometry(64, { scaleX: 1.0, scaleY: 1.2, scaleZ: 0.7, distortion: 0.08 });
     case 'accessories':
-      // Compact, rounded shape
-      return createBlobGeometry(64, { scaleX: 0.8, scaleY: 0.8, scaleZ: 0.8, distortion: 0.1 });
+      // Compact, rounded precision profile
+      return createBlobGeometry(64, { scaleX: 0.85, scaleY: 0.85, scaleZ: 0.85, distortion: 0.1 });
     case 'electronics':
-      // More angular, tech-inspired
-      return createBlobGeometry(64, { scaleX: 1.1, scaleY: 0.6, scaleZ: 0.8, distortion: 0.05 });
+      // Sleek, angular tech-inspired slab
+      return createBlobGeometry(64, { scaleX: 1.15, scaleY: 0.6, scaleZ: 0.8, distortion: 0.05 });
     default:
       return createBlobGeometry(64);
   }
@@ -65,8 +70,12 @@ function getCategoryMaterial(category: string) {
   switch (category.toLowerCase()) {
     case 'footwear':
       return { roughness: 0.6, metalness: 0.1, envMapIntensity: 0.5 };
+    case 'outerwear':
+    case 'apparel':
     case 'clothing':
-      return { roughness: 0.8, metalness: 0.0, envMapIntensity: 0.3 };
+      return { roughness: 0.78, metalness: 0.05, envMapIntensity: 0.35 };
+    case 'bags':
+      return { roughness: 0.65, metalness: 0.15, envMapIntensity: 0.45 };
     case 'accessories':
       return { roughness: 0.3, metalness: 0.7, envMapIntensity: 1.0 };
     case 'electronics':

@@ -34,7 +34,7 @@ const IntroScene = dynamic(() => import('@/components/three/IntroScene'), {
   ),
 });
 
-import { homeCategories as categories, features, testimonials } from '@/lib/data/products';
+import { homeCategories as categories, features, testimonials, mockProducts } from '@/lib/data/products';
 
 interface ApiProduct {
   _id: string;
@@ -128,14 +128,18 @@ export default function HomePage() {
   }, [introSeen, introComplete, shouldShowIntro]);
 
   useEffect(() => {
+    const fallbackFeatured = mockProducts.filter((p) => p.featured).slice(0, 8);
     async function fetchFeaturedProducts() {
       try {
         const { data } = await api.get('/products?limit=8');
-        if (data.success && data.data?.products) {
+        if (data.success && data.data?.products?.length) {
           setFeaturedProducts(data.data.products.map(transformProduct));
+        } else {
+          setFeaturedProducts(fallbackFeatured);
         }
       } catch (err) {
-        console.error('Failed to fetch featured products:', err);
+        console.error('Failed to fetch featured products, using demo catalog:', err);
+        setFeaturedProducts(fallbackFeatured);
       } finally {
         setFeaturedLoading(false);
       }
